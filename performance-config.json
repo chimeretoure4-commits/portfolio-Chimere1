@@ -1,0 +1,122 @@
+{
+  "name": "Baye Touré Portfolio - Performance Config",
+  "version": "1.0.0",
+  "performance": {
+    "targets": {
+      "lighthouse": {
+        "performance": 90,
+        "accessibility": 95,
+        "best-practices": 95,
+        "seo": 95,
+        "pwa": 90
+      },
+      "core-web-vitals": {
+        "lcp": 2500,
+        "fid": 100,
+        "cls": 0.1
+      },
+      "loading": {
+        "first-contentful-paint": 1500,
+        "largest-contentful-paint": 2500,
+        "total-blocking-time": 200,
+        "cumulative-layout-shift": 0.1
+      }
+    },
+    "optimizations": {
+      "images": {
+        "lazy-loading": true,
+        "webp-support": true,
+        "compression": true,
+        "responsive": true
+      },
+      "css": {
+        "minification": true,
+        "critical-css": false,
+        "unused-css": false
+      },
+      "javascript": {
+        "minification": true,
+        "defer-loading": true,
+        "tree-shaking": false
+      },
+      "fonts": {
+        "preload": true,
+        "display-swap": true,
+        "font-face-observer": false
+      },
+      "caching": {
+        "static-assets": "1 year",
+        "html": "no-cache",
+        "service-worker": true
+      },
+      "compression": {
+        "gzip": true,
+        "brotli": false
+      }
+    },
+    "monitoring": {
+      "web-vitals": true,
+      "error-tracking": true,
+      "performance-observer": true,
+      "lighthouse-ci": false
+    },
+    "seo": {
+      "meta-tags": true,
+      "open-graph": true,
+      "twitter-cards": true,
+      "structured-data": false,
+      "sitemap": true,
+      "robots-txt": true
+    },
+    "accessibility": {
+      "keyboard-navigation": true,
+      "screen-reader": true,
+      "color-contrast": true,
+      "focus-management": true,
+      "aria-labels": true
+    }
+  },
+  "build": {
+    "tools": {
+      "css-minifier": "clean-css",
+      "js-minifier": "terser",
+      "image-optimizer": "imagemin",
+      "linter": "eslint",
+      "formatter": "prettier"
+    },
+    "paths": {
+      "src": "./",
+      "dist": "./dist",
+      "assets": "./images",
+      "css": "./style.css",
+      "js": "./script.js"
+    },
+    "commands": {
+      "minify-css": "cleancss -o style.min.css style.css",
+      "minify-js": "terser script.js -o script.min.js --compress --mangle",
+      "optimize-images": "imagemin images/* --out-dir=images/optimized",
+      "lighthouse": "lighthouse http://localhost:8000 --output html"
+    }
+  },
+  "deployment": {
+    "platforms": {
+      "netlify": {
+        "build-command": "npm run build",
+        "publish-directory": "./",
+        "redirects": "_redirects"
+      },
+      "vercel": {
+        "build-command": "npm run build",
+        "output-directory": "./"
+      },
+      "github-pages": {
+        "build-command": "npm run build",
+        "cname": false
+      }
+    },
+    "domains": {
+      "production": "https://yourusername.github.io/portfolio-baye-toure",
+      "staging": "https://staging.yourusername.github.io/portfolio-baye-toure"
+    }
+  }
+}

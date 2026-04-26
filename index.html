@@ -1,0 +1,1246 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Baye Abdoulaye Chimére Touré | Fullstack Developpeur</title>
+
+  <!-- Preconnect to external domains -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- DNS prefetch for performance -->
+  <link rel="dns-prefetch" href="//cdnjs.cloudflare.com" />
+
+  <!-- Optimized font loading -->
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&display=swap"></noscript>
+
+  <!-- Font Awesome with integrity check -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-AvvX2JlptEDVpOv4//vGJ2gQjr2z5MmGh8BJtqZG1PwF8oKAj3MNvSN6F9qG8T8U4F6QF6jOj1D4sWV1fKcIcA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Optimized CSS loading -->
+  <link rel="stylesheet" href="style.min.css" />
+  <link rel="stylesheet" href="premium-effects.min.css" />
+
+  <!-- Meta tags for SEO and performance -->
+  <meta name="description" content="Portfolio de Baye Abdoulaye Chimére Touré - Développeur Fullstack React, Node.js, MongoDB. Découvrez mes projets et compétences en développement web." />
+  <meta name="keywords" content="développeur fullstack, react, nodejs, mongodb, portfolio, web development" />
+  <meta name="author" content="Baye Abdoulaye Chimére Touré" />
+
+  <!-- Open Graph meta tags -->
+  <meta property="og:title" content="Baye Abdoulaye Chimére Touré | Fullstack Developer" />
+  <meta property="og:description" content="Portfolio professionnel - Développeur Fullstack spécialisé en React, Node.js et MongoDB" />
+  <meta property="og:image" content="images/portfolio-preview.jpg" />
+  <meta property="og:url" content="https://yourusername.github.io/portfolio-baye-toure" />
+  <meta property="og:type" content="website" />
+
+  <!-- Favicon and app icons -->
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico" />
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
+  <link rel="manifest" href="manifest.json" />
+
+  <!-- Preload critical resources -->
+  <link rel="preload" href="script.min.js" as="script" />
+  <link rel="preload" href="images/hero-bg.jpg" as="image" />
+
+  <!-- Theme color for mobile browsers -->
+  <meta name="theme-color" content="#00ff88" />
+  <meta name="msapplication-TileColor" content="#00ff88" />
+</head>
+<body>
+  <div class="global-3d-bg">
+    <div class="floating-3d-element cube-1">
+      <div class="cube-face front"></div>
+      <div class="cube-face back"></div>
+      <div class="cube-face left"></div>
+      <div class="cube-face right"></div>
+      <div class="cube-face top"></div>
+      <div class="cube-face bottom"></div>
+    </div>
+
+    <div class="floating-3d-element sphere-1">
+      <div class="sphere-glow"></div>
+    </div>
+
+    <div class="floating-3d-element cone-1">
+      <div class="cone-base"></div>
+      <div class="cone-side"></div>
+    </div>
+
+    <div class="floating-3d-element pyramid-1">
+      <div class="pyramid-face front"></div>
+      <div class="pyramid-face left"></div>
+      <div class="pyramid-face right"></div>
+      <div class="pyramid-face bottom"></div>
+    </div>
+
+    <div class="code-particle-3d particle-1">{ }</div>
+    <div class="code-particle-3d particle-2">&lt;/&gt;</div>
+    <div class="code-particle-3d particle-3">=&gt;</div>
+    <div class="code-particle-3d particle-4">API</div>
+    <div class="code-particle-3d particle-5">DB</div>
+    <div class="code-particle-3d particle-6">React</div>
+    <div class="code-particle-3d particle-7">Node</div>
+    <div class="code-particle-3d particle-8">SQL</div>
+
+    <svg class="connection-lines" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <linearGradient id="lineGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" style="stop-color:#00ff88;stop-opacity:0.3" />
+          <stop offset="50%" style="stop-color:#00ff88;stop-opacity:0.8" />
+          <stop offset="100%" style="stop-color:#00ff88;stop-opacity:0.3" />
+        </linearGradient>
+      </defs>
+      <path d="M200,150 Q400,100 600,200 T1000,150" stroke="url(#lineGradient)" stroke-width="2" fill="none" class="animated-path">
+        <animate attributeName="stroke-dasharray" values="0,1000;1000,0" dur="8s" repeatCount="indefinite"/>
+      </path>
+      <path d="M150,400 Q350,450 550,350 T950,400" stroke="url(#lineGradient)" stroke-width="2" fill="none" class="animated-path">
+        <animate attributeName="stroke-dasharray" values="0,1000;1000,0" dur="6s" repeatCount="indefinite"/>
+      </path>
+      <path d="M300,600 Q500,550 700,650 T1100,600" stroke="url(#lineGradient)" stroke-width="2" fill="none" class="animated-path">
+        <animate attributeName="stroke-dasharray" values="0,1000;1000,0" dur="10s" repeatCount="indefinite"/>
+      </path>
+    </svg>
+
+    <div class="light-ray ray-1"></div>
+    <div class="light-ray ray-2"></div>
+    <div class="light-ray ray-3"></div>
+
+    <div class="geometric-pattern pattern-1">
+      <div class="hexagon"></div>
+      <div class="hexagon inner"></div>
+    </div>
+    <div class="geometric-pattern pattern-2">
+      <div class="triangle"></div>
+      <div class="triangle"></div>
+      <div class="triangle"></div>
+    </div>
+  </div>
+
+  <!-- CURSOR CUSTOM -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- LOADER -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-brand">
+        <div class="loader-mark"></div>
+        <div>
+          <span class="loader-title">BACT </>  </span>
+          <span class="loader-label">Développeur Web Fullstack</span>
+        </div>
+      </div>
+
+      <div class="loader-ring"></div>
+      <div class="loader-bar"></div>
+
+      <span class="loader-text">Chargement de l'expérience premium...</span>
+      <span class="loader-subtext">Design moderne · Performance · Expertise</span>
+    </div>
+  </div>
+
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-logo">
+      <span class="logo-bracket">&lt;</span>BACT<span class="logo-bracket">/&gt;</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#home" class="nav-link active">Accueil</a></li>
+      <li><a href="#about" class="nav-link">À Propos</a></li>
+      <li><a href="#certificates" class="nav-link">Certificats</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#projects" class="nav-link">Projets</a></li>
+      <li><a href="#services" class="nav-link">Services</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Embauchez-moi</a>
+    <button class="burger" id="burger">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#home" class="mobile-link">Accueil</a></li>
+      <li><a href="#about" class="mobile-link">À Propos</a></li>
+      <li><a href="#certificates" class="mobile-link">Certificats</a></li>
+      <li><a href="#skills" class="mobile-link">Skills</a></li>
+      <li><a href="#projects" class="mobile-link">Projets</a></li>
+      <li><a href="#services" class="mobile-link">Services</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section id="home" class="hero">
+    <!-- 3D Grid BG -->
+    <div class="hero-grid"></div>
+    <!-- Particles -->
+    <canvas id="particles-canvas"></canvas>
+    <!-- Glowing orbs -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Disponible pour missions freelance
+      </div>
+
+      <h1 class="hero-title">
+        <span class="hero-greeting">Bonjour, je suis</span>
+        <span class="hero-name">Baye Abdoulaye <span class="accent">Chimére Touré</span></span>
+      </h1>
+
+      <div class="hero-role">
+        <span class="role-prefix">&gt;</span>
+        <span class="typed-text" id="typed"></span>
+        <span class="cursor-blink">|</span>
+      </div>
+
+      <p class="hero-desc">
+        Développeur Web Fullstack passioné, formé à <strong>GoMyCode Sénégal</strong>.
+        Je transforme des idées complexes en expériences digitales <span class="highlight">performantes</span>,
+        <span class="highlight">scalables</span> et <span class="highlight">modernes</span>.
+      </p>
+
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-num" data-target="15">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Projets</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="2">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Années d'expérience</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="10">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Technologies</span>
+        </div>
+      </div>
+
+      <div class="hero-actions">
+        <a href="#projects" class="btn-primary">
+          <span>Voir mes projets</span>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="cv-baye-touré.pdf" download class="btn-secondary">
+          <i class="fas fa-download"></i>
+          <span>Télécharger CV</span>
+        </a>
+      </div>
+
+      <div class="hero-socials">
+        <a href="https://github.com" target="_blank" class="social-link" title="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://linkedin.com" target="_blank" class="social-link" title="LinkedIn">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="https://twitter.com" target="_blank" class="social-link" title="Twitter/X">
+          <i class="fab fa-x-twitter"></i>
+        </a>
+        <a href="mailto:baye@email.com" class="social-link" title="Email">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- 3D Card Avatar with Photo -->
+    <div class="hero-visual">
+      <div class="avatar-card" id="avatarCard">
+        <!-- Developer Code Frame -->
+        <div class="code-frame">
+          <div class="code-line top-line">
+            <span class="code-comment">&lt;!-- Fullstack Developer --&gt;</span>
+            <span class="code-tag">&lt;div</span>
+            <span class="code-attr">class</span>
+            <span class="code-equal">=</span>
+            <span class="code-value">"avatar-container"</span>
+            <span class="code-tag">&gt;</span>
+          </div>
+          <div class="code-line left-line">
+            <span class="code-prop">position:</span>
+            <span class="code-value">absolute;</span><br>
+            <span class="code-prop">top:</span>
+            <span class="code-value">50%;</span><br>
+            <span class="code-prop">transform:</span>
+            <span class="code-value">translateY(-50%);</span>
+          </div>
+          <div class="code-line right-line">
+            <span class="tech-icon"><i class="fab fa-react"></i></span><br>
+            <span class="tech-icon"><i class="fab fa-node-js"></i></span><br>
+            <span class="tech-icon"><i class="fab fa-html5"></i></span>
+          </div>
+          <div class="code-line bottom-line">
+            <span class="code-tag">&lt;/div&gt;</span>
+            <span class="code-comment">&lt;!-- Skills: React, Node.js, MongoDB --&gt;</span>
+          </div>
+        </div>
+
+        <div class="avatar-card-frame">
+          <div class="frame-border-top"></div>
+          <div class="frame-border-right"></div>
+          <div class="frame-border-bottom"></div>
+          <div class="frame-border-left"></div>
+        </div>
+        <div class="avatar-card-inner">
+          <img src="images/photo-de-chimere.jpeg" alt="Baye Abdoulaye Chimère Touré" class="avatar-photo" loading="lazy">
+          <div class="avatar-overlay"></div>
+          <div class="avatar-badge-tag photo-badge">
+            <i class="fas fa-code"></i> Fullstack Dev
+          </div>
+
+          <!-- Floating Code Particles -->
+          <div class="code-particles">
+            <div class="code-particle">{ }</div>
+            <div class="code-particle">&lt;/&gt;</div>
+            <div class="code-particle">=&gt;</div>
+            <div class="code-particle">&amp;&amp;</div>
+            <div class="code-particle">///</div>
+            <div class="code-particle">===</div>
+          </div>
+
+          <!-- Terminal Cursor -->
+          <div class="terminal-cursor"></div>
+        </div>
+      </div>
+      <!-- Floating elements -->
+      <div class="float-badge fb-1"><i class="fab fa-react"></i> React</div>
+      <div class="float-badge fb-2"><i class="fab fa-node-js"></i> Node.js</div>
+      <div class="float-badge fb-3"><i class="fas fa-database"></i> MongoDB</div>
+      <div class="float-badge fb-4"><i class="fab fa-vuejs"></i> Vue.js</div>
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="scroll-wheel"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section id="about" class="about section">
+    <div class="section-label">01 / À PROPOS</div>
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual">
+          <!-- Developer Code Rain Background -->
+          <div class="code-rain-bg">
+            <div class="code-stream stream-1">const developer = {</div>
+            <div class="code-stream stream-2">  name: "Baye Abdoulaye Chimére Touré",</div>
+            <div class="code-stream stream-3">  skills: ["React", "Node.js"],</div>
+            <div class="code-stream stream-4">  passion: "Innovation"</div>
+            <div class="code-stream stream-5">};</div>
+          </div>
+
+          <!-- Animated Terminal -->
+          <div class="dev-terminal">
+            <div class="terminal-header">
+              <div class="terminal-buttons">
+                <span class="terminal-btn close"></span>
+                <span class="terminal-btn minimize"></span>
+                <span class="terminal-btn maximize"></span>
+              </div>
+              <div class="terminal-title">bayetoure@portfolio: ~</div>
+            </div>
+            <div class="terminal-body">
+              <div class="terminal-line">
+                <span class="terminal-prompt">$</span>
+                <span class="terminal-command">whoami</span>
+              </div>
+              <div class="terminal-output">Baye Abdoulaye Chimére Touré</div>
+              <div class="terminal-line">
+                <span class="terminal-prompt">$</span>
+                <span class="terminal-command">cat skills.txt</span>
+              </div>
+              <div class="terminal-output typing-animation">
+                <span class="typed-text" id="terminalSkills"></span>
+                <span class="cursor-blink">|</span>
+              </div>
+              <div class="terminal-line">
+                <span class="terminal-prompt">$</span>
+                <span class="terminal-command">echo $PASSION</span>
+              </div>
+              <div class="terminal-output">Innovation & Excellence</div>
+            </div>
+          </div>
+
+          <div class="about-card-3d" id="aboutCard">
+            <div class="about-img-container">
+              <img src="images/photo-de-chimere.jpeg" alt="Baye Abdoulaye Chimére Touré" class="about-photo" loading="lazy">
+              <div class="about-badge-exp">
+                <span class="exp-num">2</span>
+                <span class="exp-text">ans d'<br>expérience</span>
+              </div>
+
+              <!-- Floating Code Elements -->
+              <div class="floating-code-elements">
+                <div class="code-element elem-1"><i class="fab fa-react"></i></div>
+                <div class="code-element elem-2"><i class="fab fa-node-js"></i></div>
+                <div class="code-element elem-3"><i class="fas fa-database"></i></div>
+                <div class="code-element elem-4"><i class="fab fa-git-alt"></i></div>
+                <div class="code-element elem-5"><i class="fab fa-docker"></i></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <h2 class="section-title">Développeur passionné<br><span class="green">par les solutions innovantes</span></h2>
+          <p class="about-text">
+            Je suis <strong>Baye Abdoulaye Chimére Touré</strong>, développeur Web Fullstack basé au <strong>Sénégal</strong>.
+            Formé à <strong>GoMyCode.sn</strong>, j'ai acquis une expertise solide dans la création d'applications web complètes,
+            du frontend interactif au backend robuste.
+          </p>
+          <p class="about-text">
+            Mon approche combine <span class="highlight">créativité</span> et <span class="highlight">rigueur technique</span>.
+            Je suis constamment à la recherche de nouvelles technologies et de meilleures pratiques pour livrer
+            des solutions qui surpassent les attentes.
+          </p>
+
+          <div class="about-info-grid">
+            <div class="info-item">
+              <span class="info-label">Localisation</span>
+              <span class="info-value"><i class="fas fa-map-marker-alt"></i> Dakar, Sénégal</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Formation</span>
+              <span class="info-value"><i class="fas fa-graduation-cap"></i> GoMyCode.sn</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Email</span>
+              <span class="info-value"><i class="fas fa-envelope"></i> chimeretoure4@gmail.com</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Langues</span>
+              <span class="info-value"><i class="fas fa-language"></i> Français, Wolof, Anglais</span>
+            </div>
+          </div>
+
+          <div class="about-actions">
+            <a href="#contact" class="btn-primary">Me contacter</a>
+            <a href="cv-baye-touré.pdf" download class="btn-outline">
+              <i class="fas fa-file-alt"></i> Mon CV
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CERTIFICATES SECTION ===== -->
+  <section id="certificates" class="certificates section">
+    <div class="section-label">02 / CERTIFICATS</div>
+    <div class="container">
+      <h2 class="section-title centered">Diplômes & <span class="green">Certifications</span></h2>
+      <p class="section-subtitle">Mes qualifications et formations validées</p>
+
+      <div class="certificate-banner">
+        <div class="certificate-technology-layer">
+          <span class="cert-tech-stream stream-a">const stack = ['React', 'Node', 'Docker']</span>
+          <span class="cert-tech-stream stream-b">git push origin main --secure</span>
+          <span class="cert-tech-stream stream-c">build && deploy</span>
+          <span class="cert-tech-chip chip-1">API</span>
+          <span class="cert-tech-chip chip-2">CI/CD</span>
+          <span class="cert-tech-chip chip-3">GraphQL</span>
+          <span class="cert-tech-chip chip-4">Docker</span>
+        </div>
+
+        <div class="certificate-preview">
+          <p class="certificate-preview-text">Cliquez sur le bouton pour afficher le certificat complet.</p>
+          <img src="images/certificat-dev.jpeg" alt="Certificat de développement" class="certificate-featured-img certificate-hidden" loading="lazy" />
+        </div>
+
+        <button id="toggleCertificateBtn" class="certificate-btn">Afficher le certificat</button>
+      </div>
+
+      <div class="certificates-empty">
+        <p>Certificats disponibles sur demande. Le contenu détaillé a été retiré comme demandé.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS SECTION ===== -->
+  <section id="skills" class="skills section">
+    <!-- 3D Background Effects for Skills -->
+    <div class="skills-3d-bg">
+      <!-- Floating Tech Elements -->
+      <div class="tech-float tech-1">
+        <div class="tech-icon-3d">⚛️</div>
+        <span class="tech-label">React</span>
+      </div>
+      <div class="tech-float tech-2">
+        <div class="tech-icon-3d">🟢</div>
+        <span class="tech-label">Node.js</span>
+      </div>
+      <div class="tech-float tech-3">
+        <div class="tech-icon-3d">🐳</div>
+        <span class="tech-label">Docker</span>
+      </div>
+      <div class="tech-float tech-4">
+        <div class="tech-icon-3d">📊</div>
+        <span class="tech-label">MongoDB</span>
+      </div>
+      <div class="tech-float tech-5">
+        <div class="tech-icon-3d">🔧</div>
+        <span class="tech-label">Git</span>
+      </div>
+      <div class="tech-float tech-6">
+        <div class="tech-icon-3d">🎨</div>
+        <span class="tech-label">CSS3</span>
+      </div>
+
+      <!-- Code Particles -->
+      <div class="code-particle-3d cp-1">{ }</div>
+      <div class="code-particle-3d cp-2">&lt;/&gt;</div>
+      <div class="code-particle-3d cp-3">=&gt;</div>
+      <div class="code-particle-3d cp-4">API</div>
+      <div class="code-particle-3d cp-5">DB</div>
+      <div class="code-particle-3d cp-6">React</div>
+      <div class="code-particle-3d cp-7">Node</div>
+      <div class="code-particle-3d cp-8">SQL</div>
+
+      <!-- Console Commands -->
+      <div class="console-float cf-1">
+        <code>npm install</code>
+      </div>
+      <div class="console-float cf-2">
+        <code>git commit -m</code>
+      </div>
+      <div class="console-float cf-3">
+        <code>docker build</code>
+      </div>
+
+      <!-- Geometric Shapes -->
+      <div class="geo-shape gs-1"></div>
+      <div class="geo-shape gs-2"></div>
+      <div class="geo-shape gs-3"></div>
+
+      <!-- Connection Lines -->
+      <svg class="skills-connection-lines" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="skillsLineGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" style="stop-color:#00ff88;stop-opacity:0.2" />
+            <stop offset="50%" style="stop-color:#00ff88;stop-opacity:0.6" />
+            <stop offset="100%" style="stop-color:#00ff88;stop-opacity:0.2" />
+          </linearGradient>
+        </defs>
+        <path d="M100,200 Q300,150 500,250 T900,200" stroke="url(#skillsLineGradient)" stroke-width="1" fill="none" class="animated-path">
+          <animate attributeName="stroke-dasharray" values="0,800;800,0" dur="12s" repeatCount="indefinite"/>
+        </path>
+        <path d="M150,500 Q350,450 550,550 T950,500" stroke="url(#skillsLineGradient)" stroke-width="1" fill="none" class="animated-path">
+          <animate attributeName="stroke-dasharray" values="0,800;800,0" dur="10s" repeatCount="indefinite"/>
+        </path>
+      </svg>
+    </div>
+
+    <div class="section-label">03 / COMPÉTENCES</div>
+    <div class="container">
+      <h2 class="section-title centered">Stack Technique<br><span class="green">& Compétences</span></h2>
+      <p class="section-subtitle">Technologies maîtrisées et outils de développement</p>
+
+      <div class="skills-tabs">
+        <button class="skills-tab active" data-tab="frontend">Frontend</button>
+        <button class="skills-tab" data-tab="backend">Backend</button>
+        <button class="skills-tab" data-tab="tools">Outils & DevOps</button>
+        <button class="skills-tab" data-tab="soft">Soft Skills</button>
+      </div>
+
+      <div class="skills-content">
+        <!-- FRONTEND -->
+        <div class="tab-pane active" id="tab-frontend">
+          <div class="skills-grid">
+            <div class="skill-card" data-level="90">
+              <div class="skill-icon"><i class="fab fa-html5"></i></div>
+              <div class="skill-info">
+                <span class="skill-name">HTML5</span>
+                <div class="skill-bar"><div class="skill-fill" data-w="90"></div></div>
+                <span class="skill-pct">90%</span>
+              </div>
+            </div>
+            <div class="skill-card" data-level="85">
+              <div class="skill-icon"><i class="fab fa-css3-alt"></i></div>
+              <div class="skill-info">
+                <span class="skill-name">CSS3 / SASS</span>
+                <div class="skill-bar"><div class="skill-fill" data-w="85"></div></div>
+                <span class="skill-pct">85%</span>
+              </div>
+            </div>
+            <div class="skill-card" data-level="88">
+              <div class="skill-icon"><i class="fab fa-js-square"></i></div>
+              <div class="skill-info">
+                <span class="skill-name">JavaScript ES6+</span>
+                <div class="skill-bar"><div class="skill-fill" data-w="88"></div></div>
+                <span class="skill-pct">88%</span>
+              </div>
+            </div>
+            <div class="skill-card" data-level="82">
+              <div class="skill-icon"><i class="fab fa-react"></i></div>
+              <div class="skill-info">
+                <span class="skill-name">React.js</span>
+                <div class="skill-bar"><div class="skill-fill" data-w="82"></div></div>
+                <span class="skill-pct">82%</span>
+              </div>
+            </div>
+            <div class="skill-card" data-level="75">
+              <div class="skill-icon"><i class="fab fa-vuejs"></i></div>
+              <div class="skill-info">
+                <span class="skill-name">Vue.js</span>
+                <div class="skill-bar"><div class="skill-fill" data-w="75"></div></div>
+                <span class="skill-pct">75%</span>
+              </div>
+            </div>
+            <div class="skill-card" data-level="80">
+              <div class="skill-icon"><i class="fab fa-bootstrap"></i></div>
+              <div class="skill-info">
+                <span class="skill-name">Bootstrap / Tailwind</span>
+                <div class="skill-bar"><div class="skill-fill" data-w="80"></div></div>
+                <span class="skill-pct">80%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- BACKEND -->
+        <div class="tab-pane" id="tab-backend">
+          <div class="skills-grid">
+            <div class="skill-card" data-level="83">
+              <div class="skill-icon"><i class="fab fa-node-js"></i></div>
+              <div class="skill-info">
+                <span class="skill-name">Node.js / Express</span>
+                <div class="skill-bar"><div class="skill-fill" data-w="83"></div></div>
+                <span class="skill-pct">83%</span>
+              </div>
+            </div>
+            <div class="skill-card" data-level="78">
+              <div class="skill-icon"><i class="fab fa-php"></i></div>
+              <div class="skill-info">
+                <span class="skill-name">PHP / Laravel</span>
+                <div class="skill-bar"><div class="skill-fill" data-w="78"></div></div>
+                <span class="skill-pct">78%</span>
+              </div>
+            </div>
+            <div class="skill-card" data-level="80">
+              <div class="skill-icon"><i class="fas fa-database"></i></div>
+              <div class="skill-info">
+                <span class="skill-name">MongoDB</span>
+                <div class="skill-bar"><div class="skill-fill" data-w="80"></div></div>
+                <span class="skill-pct">80%</span>
+              </div>
+            </div>
+            <div class="skill-card" data-level="75">
+              <div class="skill-icon"><i class="fas fa-server"></i></div>
+              <div class="skill-info">
+                <span class="skill-name">MySQL / PostgreSQL</span>
+                <div class="skill-bar"><div class="skill-fill" data-w="75"></div></div>
+                <span class="skill-pct">75%</span>
+              </div>
+            </div>
+            <div class="skill-card" data-level="70">
+              <div class="skill-icon"><i class="fas fa-plug"></i></div>
+              <div class="skill-info">
+                <span class="skill-name">REST API / GraphQL</span>
+                <div class="skill-bar"><div class="skill-fill" data-w="70"></div></div>
+                <span class="skill-pct">70%</span>
+              </div>
+            </div>
+            <div class="skill-card" data-level="72">
+              <div class="skill-icon"><i class="fas fa-lock"></i></div>
+              <div class="skill-info">
+                <span class="skill-name">JWT / Auth</span>
+                <div class="skill-bar"><div class="skill-fill" data-w="72"></div></div>
+                <span class="skill-pct">72%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TOOLS -->
+        <div class="tab-pane" id="tab-tools">
+          <div class="tools-grid">
+            <div class="tool-badge"><i class="fab fa-git-alt"></i> Git / GitHub</div>
+            <div class="tool-badge"><i class="fab fa-docker"></i> Docker</div>
+            <div class="tool-badge"><i class="fab fa-linux"></i> Linux / Bash</div>
+            <div class="tool-badge"><i class="fas fa-cloud"></i> Vercel / Netlify</div>
+            <div class="tool-badge"><i class="fab fa-aws"></i> AWS (Bases)</div>
+            <div class="tool-badge"><i class="fas fa-code"></i> VS Code</div>
+            <div class="tool-badge"><i class="fas fa-palette"></i> Figma</div>
+            <div class="tool-badge"><i class="fas fa-tasks"></i> Agile / Scrum</div>
+            <div class="tool-badge"><i class="fas fa-cube"></i> Postman</div>
+            <div class="tool-badge"><i class="fas fa-fire"></i> Firebase</div>
+            <div class="tool-badge"><i class="fas fa-spinner"></i> Webpack / Vite</div>
+            <div class="tool-badge"><i class="fab fa-npm"></i> NPM / Yarn</div>
+          </div>
+        </div>
+
+        <!-- SOFT SKILLS -->
+        <div class="tab-pane" id="tab-soft">
+          <div class="soft-grid">
+            <div class="soft-card">
+              <div class="soft-icon"><i class="fas fa-brain"></i></div>
+              <h4>Problem Solving</h4>
+              <p>Analyse et résolution de problèmes complexes avec des approches méthodiques.</p>
+            </div>
+            <div class="soft-card">
+              <div class="soft-icon"><i class="fas fa-users"></i></div>
+              <h4>Travail en Équipe</h4>
+              <p>Expérience en collaboration agile, communication claire et esprit d'équipe.</p>
+            </div>
+            <div class="soft-card">
+              <div class="soft-icon"><i class="fas fa-clock"></i></div>
+              <h4>Gestion du Temps</h4>
+              <p>Respect des délais, priorisation des tâches et livraison dans les temps.</p>
+            </div>
+            <div class="soft-card">
+              <div class="soft-icon"><i class="fas fa-lightbulb"></i></div>
+              <h4>Créativité</h4>
+              <p>Solutions innovantes, UI/UX attrayantes et approches originales.</p>
+            </div>
+            <div class="soft-card">
+              <div class="soft-icon"><i class="fas fa-book-open"></i></div>
+              <h4>Apprentissage Continu</h4>
+              <p>Veille technologique permanente et adaptation rapide aux nouvelles technologies.</p>
+            </div>
+            <div class="soft-card">
+              <div class="soft-icon"><i class="fas fa-comments"></i></div>
+              <h4>Communication</h4>
+              <p>Expression claire des idées techniques aux clients non-techniques.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS SECTION ===== -->
+  <section id="projects" class="projects section">
+    <div class="section-label">04 / PROJETS</div>
+    <div class="container">
+      <h2 class="section-title centered">Mes Réalisations<br><span class="green">& Projets</span></h2>
+      <p class="section-subtitle">Applications web développées avec passion et expertise</p>
+
+      <div class="project-filters">
+        <button class="filter-btn active" data-filter="all">Tous</button>
+        <button class="filter-btn" data-filter="fullstack">Fullstack</button>
+        <button class="filter-btn" data-filter="frontend">Frontend</button>
+        <button class="filter-btn" data-filter="backend">Backend</button>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+
+        <div class="project-card" data-category="fullstack">
+          <div class="project-img">
+            <div class="project-mockup pm-1">
+              <div class="pm-bar"><span></span><span></span><span></span></div>
+              <div class="pm-content">
+                <div class="pm-line w-80"></div>
+                <div class="pm-line w-60"></div>
+                <div class="pm-blocks">
+                  <div class="pm-block"></div>
+                  <div class="pm-block"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="ptag">HTML/CSS</span>
+              <span class="ptag">JavaScript</span>
+              <span class="ptag">Responsive</span>
+            </div>
+            <h3>SUNUMARKET</h3>
+            <p>Marketplace locale du Sénégal. Plateforme d'achat-vente avec annonces, paiements sécurisés, boutiques officielles et support 7j/7.</p>
+            <div class="project-links">
+              <a href="https://chimeretoure4-commits.github.io/SUNUMARKET.SN/" class="plink-demo"><i class="fas fa-external-link-alt"></i> Démo</a>
+              <a href="#" class="plink-code"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="fullstack">
+          <div class="project-img">
+            <div class="project-mockup pm-7">
+              <div class="pm-bar"><span></span><span></span><span></span></div>
+              <div class="pm-content">
+                <div class="pm-course">
+                  <div class="pm-course-item"></div>
+                  <div class="pm-course-item"></div>
+                  <div class="pm-course-item"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="ptag">React</span>
+              <span class="ptag">Node.js</span>
+              <span class="ptag">PostgreSQL</span>
+            </div>
+            <h3>EduLearn - Plateforme E-Learning</h3>
+            <p>Plateforme d'apprentissage en ligne avec cours vidéo, quiz interactifs, certification et suivi de progression en temps réel.</p>
+            <div class="project-links">
+              <a href="#" class="plink-demo"><i class="fas fa-external-link-alt"></i> Démo</a>
+              <a href="#" class="plink-code"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="backend">
+          <div class="project-img">
+            <div class="project-mockup pm-8">
+              <div class="pm-bar"><span></span><span></span><span></span></div>
+              <div class="pm-content pm-code">
+                <span class="code-mock">GET /accounts <em>200</em></span>
+                <span class="code-mock">POST /transfer <em>201</em></span>
+                <span class="code-mock">GET /history <em>200</em></span>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="ptag">Node.js</span>
+              <span class="ptag">Express</span>
+              <span class="ptag">MongoDB</span>
+            </div>
+            <h3>FinBank - Système Bancaire Digital</h3>
+            <p>Application bancaire sécurisée avec gestion de comptes, transactions, virements, historique et notifications en temps réel.</p>
+            <div class="project-links">
+              <a href="#" class="plink-demo"><i class="fas fa-external-link-alt"></i> Démo</a>
+              <a href="#" class="plink-code"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="fullstack">
+          <div class="project-img">
+            <div class="project-mockup pm-9">
+              <div class="pm-bar"><span></span><span></span><span></span></div>
+              <div class="pm-content">
+                <div class="pm-tracking">
+                  <div class="pm-track-line"></div>
+                  <div class="pm-track-point"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="ptag">React</span>
+              <span class="ptag">Socket.io</span>
+              <span class="ptag">Firebase</span>
+            </div>
+            <h3>TrackHub - Suivi de Livraison</h3>
+            <p>Application de suivi de colis en temps réel avec carte interactive, notifications SMS/Email, historique et support client intégré.</p>
+            <div class="project-links">
+              <a href="#" class="plink-demo"><i class="fas fa-external-link-alt"></i> Démo</a>
+              <a href="#" class="plink-code"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="fullstack">
+          <div class="project-img">
+            <div class="project-mockup pm-10">
+              <div class="pm-bar"><span></span><span></span><span></span></div>
+              <div class="pm-content">
+                <div class="pm-crm-grid">
+                  <div class="pm-crm-card"></div>
+                  <div class="pm-crm-card"></div>
+                  <div class="pm-crm-card"></div>
+                  <div class="pm-crm-card"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="ptag">Vue.js</span>
+              <span class="ptag">Laravel</span>
+              <span class="ptag">MySQL</span>
+            </div>
+            <h3>SalesHub - CRM pour Startups</h3>
+            <p>CRM complet pour gérer les clients, les ventes, les opportunités, les pipelines et générer des rapports analytiques détaillés.</p>
+            <div class="project-links">
+              <a href="#" class="plink-demo"><i class="fas fa-external-link-alt"></i> Démo</a>
+              <a href="#" class="plink-code"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="frontend">
+          <div class="project-img">
+            <div class="project-mockup pm-11">
+              <div class="pm-bar"><span></span><span></span><span></span></div>
+              <div class="pm-content">
+                <div class="pm-booking">
+                  <div class="pm-car-item"></div>
+                  <div class="pm-car-rating"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="ptag">React</span>
+              <span class="ptag">Stripe API</span>
+              <span class="ptag">Google Maps</span>
+            </div>
+            <h3>RentFlow - Location de Véhicules</h3>
+            <p>Plateforme de location de véhicules avec réservation en ligne, paiement sécurisé Stripe, géolocalisation et avis clients.</p>
+            <div class="project-links">
+              <a href="#" class="plink-demo"><i class="fas fa-external-link-alt"></i> Démo</a>
+              <a href="#" class="plink-code"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES SECTION ===== -->
+  <section id="services" class="services section">
+    <!-- 3D Background Effects for Services -->
+    <div class="services-3d-bg">
+      <!-- Floating Tech Elements -->
+      <div class="tech-float tech-1">
+        <div class="tech-icon-3d">⚛️</div>
+        <span class="tech-label">React</span>
+      </div>
+      <div class="tech-float tech-2">
+        <div class="tech-icon-3d">🟢</div>
+        <span class="tech-label">Node.js</span>
+      </div>
+      <div class="tech-float tech-3">
+        <div class="tech-icon-3d">🐳</div>
+        <span class="tech-label">Docker</span>
+      </div>
+      <div class="tech-float tech-4">
+        <div class="tech-icon-3d">📊</div>
+        <span class="tech-label">MongoDB</span>
+      </div>
+      <div class="tech-float tech-5">
+        <div class="tech-icon-3d">🔧</div>
+        <span class="tech-label">Git</span>
+      </div>
+      <div class="tech-float tech-6">
+        <div class="tech-icon-3d">🎨</div>
+        <span class="tech-label">CSS3</span>
+      </div>
+
+      <!-- Code Particles -->
+      <div class="code-particle-3d cp-1">{ }</div>
+      <div class="code-particle-3d cp-2">&lt;/&gt;</div>
+      <div class="code-particle-3d cp-3">=&gt;</div>
+      <div class="code-particle-3d cp-4">API</div>
+      <div class="code-particle-3d cp-5">DB</div>
+      <div class="code-particle-3d cp-6">React</div>
+      <div class="code-particle-3d cp-7">Node</div>
+      <div class="code-particle-3d cp-8">SQL</div>
+
+      <!-- Console Commands -->
+      <div class="console-float cf-1">
+        <code>npm install</code>
+      </div>
+      <div class="console-float cf-2">
+        <code>git commit -m</code>
+      </div>
+      <div class="console-float cf-3">
+        <code>docker build</code>
+      </div>
+
+      <!-- Geometric Shapes -->
+      <div class="geo-shape gs-1"></div>
+      <div class="geo-shape gs-2"></div>
+      <div class="geo-shape gs-3"></div>
+
+      <!-- Connection Lines -->
+      <svg class="services-connection-lines" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="servicesLineGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" style="stop-color:#00ff88;stop-opacity:0.2" />
+            <stop offset="50%" style="stop-color:#00ff88;stop-opacity:0.6" />
+            <stop offset="100%" style="stop-color:#00ff88;stop-opacity:0.2" />
+          </linearGradient>
+        </defs>
+        <path d="M100,200 Q300,150 500,250 T900,200" stroke="url(#servicesLineGradient)" stroke-width="1" fill="none" class="animated-path">
+          <animate attributeName="stroke-dasharray" values="0,800;800,0" dur="12s" repeatCount="indefinite"/>
+        </path>
+        <path d="M150,500 Q350,450 550,550 T950,500" stroke="url(#servicesLineGradient)" stroke-width="1" fill="none" class="animated-path">
+          <animate attributeName="stroke-dasharray" values="0,800;800,0" dur="10s" repeatCount="indefinite"/>
+        </path>
+      </svg>
+    </div>
+
+    <div class="section-label">05 / SERVICES</div>
+    <div class="container">
+      <h2 class="section-title centered">Ce Que Je<br><span class="green">Peux Faire Pour Vous</span></h2>
+      <p class="section-subtitle">Services professionnels proposés aux entreprises et startups</p>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-num">01</div>
+          <div class="service-icon"><i class="fas fa-laptop-code"></i></div>
+          <h3>Développement Frontend</h3>
+          <p>Création d'interfaces utilisateur modernes, responsives et performantes avec React.js, Vue.js et les dernières technologies CSS.</p>
+          <ul class="service-list">
+            <li>UI/UX Responsive</li>
+            <li>Animations avancées</li>
+            <li>Optimisation performances</li>
+            <li>Accessibilité WCAG</li>
+          </ul>
+        </div>
+
+        <div class="service-card featured-service">
+          <div class="service-num">02</div>
+          <div class="service-icon"><i class="fas fa-server"></i></div>
+          <h3>Développement Backend</h3>
+          <p>Architecture serveur robuste et scalable avec Node.js/Express, gestion de bases de données et APIs sécurisées.</p>
+          <ul class="service-list">
+            <li>API REST / GraphQL</li>
+            <li>Authentification JWT</li>
+            <li>Base de données (SQL/NoSQL)</li>
+            <li>Microservices</li>
+          </ul>
+        </div>
+
+        <div class="service-card">
+          <div class="service-num">03</div>
+          <div class="service-icon"><i class="fas fa-rocket"></i></div>
+          <h3>Application Fullstack</h3>
+          <p>Développement complet d'applications web de A à Z, de la conception à la mise en production.</p>
+          <ul class="service-list">
+            <li>Architecture MERN/MEAN</li>
+            <li>CI/CD & Déploiement</li>
+            <li>Docker & Cloud</li>
+            <li>Tests & Qualité</li>
+          </ul>
+        </div>
+
+        <div class="service-card">
+          <div class="service-num">04</div>
+          <div class="service-icon"><i class="fas fa-mobile-alt"></i></div>
+          <h3>Sites Vitrine & E-commerce</h3>
+          <p>Création de sites vitrines professionnels et boutiques en ligne optimisées pour la conversion.</p>
+          <ul class="service-list">
+            <li>Design sur mesure</li>
+            <li>SEO optimisé</li>
+            <li>Paiement intégré</li>
+            <li>Gestion de contenu</li>
+          </ul>
+        </div>
+
+        <div class="service-card">
+          <div class="service-num">05</div>
+          <div class="service-icon"><i class="fas fa-cogs"></i></div>
+          <h3>Maintenance & Support</h3>
+          <p>Maintenance continue, mise à jour, correction de bugs et support technique pour vos applications existantes.</p>
+          <ul class="service-list">
+            <li>Debugging & Hotfixes</li>
+            <li>Mises à jour sécurité</li>
+            <li>Performance audit</li>
+            <li>Support réactif</li>
+          </ul>
+        </div>
+
+        <div class="service-card">
+          <div class="service-num">06</div>
+          <div class="service-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+          <h3>Consulting & Formation</h3>
+          <p>Accompagnement technique, revue de code, formation aux meilleures pratiques de développement web.</p>
+          <ul class="service-list">
+            <li>Code Review</li>
+            <li>Architecture conseil</li>
+            <li>Formation équipes</li>
+            <li>Mentorat dev juniors</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section id="contact" class="contact section">
+    <div class="section-label">06 / CONTACT</div>
+    <div class="container">
+      <h2 class="section-title centered">Travaillons<br><span class="green">Ensemble</span></h2>
+      <p class="section-subtitle">Disponible pour des missions freelance, des projets full-time ou des collaborations</p>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Contactez-moi</h3>
+          <p>Vous avez un projet en tête ? Discutons ensemble des détails et voyons comment je peux vous aider à atteindre vos objectifs.</p>
+
+          <div class="contact-items">
+            <div class="contact-item">
+              <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div class="ci-text">
+                <span class="ci-label">Localisation</span>
+                <span class="ci-val">Dakar, Sénégal</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+              <div class="ci-text">
+                <span class="ci-label">Email</span>
+                <span class="ci-val">
+                  <a href="mailto:chimeretoure4@gmail.com" class="contact-action-btn email-btn">
+                    <i class="fas fa-envelope"></i>
+                    chimeretoure4@gmail.com
+                  </a>
+                </span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="ci-icon"><i class="fas fa-phone"></i></div>
+              <div class="ci-text">
+                <span class="ci-label">Téléphone</span>
+                <span class="ci-val">
+                  <span class="phone-number">+221 77 704 14 94</span>
+                  <a href="https://wa.me/221777041494" target="_blank" class="contact-action-btn whatsapp-btn">
+                    <i class="fab fa-whatsapp"></i>
+                    WhatsApp
+                  </a>
+                </span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="ci-icon"><i class="fas fa-clock"></i></div>
+              <div class="ci-text">
+                <span class="ci-label">Disponibilité</span>
+                <span class="ci-val available">✅ Disponible maintenant</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-socials">
+            <a href="https://github.com" target="_blank" class="csocial"><i class="fab fa-github"></i></a>
+            <a href="https://linkedin.com" target="_blank" class="csocial"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://twitter.com" target="_blank" class="csocial"><i class="fab fa-x-twitter"></i></a>
+            <a href="https://wa.me/221777041494" target="_blank" class="csocial"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <div class="contact-form-container">
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label>Votre Nom</label>
+                <input type="text" placeholder="Jean Dupont" required />
+              </div>
+              <div class="form-group">
+                <label>Votre Email</label>
+                <input type="email" placeholder="jean@email.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Sujet</label>
+              <input type="text" placeholder="Projet e-commerce, Mission freelance..." required />
+            </div>
+            <div class="form-group">
+              <label>Votre Message</label>
+              <textarea rows="5" placeholder="Décrivez votre projet ou mission..." required></textarea>
+            </div>
+            <button type="submit" class="btn-primary btn-full">
+              <span>Envoyer le message</span>
+              <i class="fas fa-paper-plane"></i>
+            </button>
+            <div class="form-success" id="formSuccess">
+              <i class="fas fa-check-circle"></i> Message envoyé avec succès !
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <span class="logo-bracket">&lt;</span>BACT<span class="logo-bracket">/&gt;</span>
+        </div>
+        <p>Développeur Web Fullstack basé à Dakar, Sénégal. Passionné par les solutions innovantes et les applications performantes.</p>
+        <div class="footer-socials">
+          <a href="#" class="fsocial"><i class="fab fa-github"></i></a>
+          <a href="#" class="fsocial"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="fsocial"><i class="fab fa-x-twitter"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#home">Accueil</a></li>
+          <li><a href="#about">À Propos</a></li>
+          <li><a href="#certificates">Certificats</a></li>
+          <li><a href="#skills">Compétences</a></li>
+          <li><a href="#projects">Projets</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-stack">
+        <h4>Stack Principale</h4>
+        <ul>
+          <li>React.js / Vue.js</li>
+          <li>Node.js / Express</li>
+          <li>MongoDB / MySQL</li>
+          <li>PHP / Laravel</li>
+          <li>Docker / Git</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Baye Abdoulaye Chimére Touré. Tous droits réservés.</p>
+      <p>Fait avec <span class="heart">❤</span> à Dakar, Sénégal</p>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-top" id="backTop" title="Retour en haut">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- Assistant virtuel -->
+  <div id="assistantWidget">
+    <button id="assistantBtn" aria-label="Ouvrir l'assistant" title="Assistant">
+      <span class="assistant-ring"></span>
+      <i class="fas fa-robot"></i>
+    </button>
+
+    <div id="assistantPanel" class="assistant-panel" aria-hidden="true">
+      <div class="assistant-header">
+        <div>
+          <span class="assistant-title">Assistant</span>
+          <span class="assistant-subtitle">Questions rapides & contact</span>
+        </div>
+        <button id="assistantClose" class="assistant-close" aria-label="Fermer le chat">×</button>
+      </div>
+
+      <div class="assistant-messages" id="assistantMessages"></div>
+
+      <div class="assistant-quick">
+        <button type="button">Qui es-tu ?</button>
+        <button type="button">Quelles sont tes compétences ?</button>
+        <button type="button">Comment te contacter ?</button>
+      </div>
+
+      <form id="assistantForm" class="assistant-form">
+        <input id="assistantInput" type="text" placeholder="Pose ta question..." autocomplete="off" />
+        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

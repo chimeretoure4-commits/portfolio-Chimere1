@@ -1,0 +1,12 @@
+# Netlify redirects
+# SPA fallback
+/*    /index.html   200
+
+# Redirects for SEO
+/about    /#about
+/certificates    /#certificates
+/skills    /#skills
+/projects    /#projects
+/services    /#services
+/contact    /#contact</content>
+<parameter name="filePath">c:\Users\SAMBA\Desktop\mon portfolio personnel\_redirects

@@ -1,0 +1,16 @@
+# Browsers that we support
+
+> 1%
+last 2 versions
+not dead
+
+# For development
+Chrome >= 60
+Firefox >= 60
+Safari >= 12
+Edge >= 79
+
+# Mobile
+iOS >= 12
+Android >= 7</content>
+<parameter name="filePath">c:\Users\SAMBA\Desktop\mon portfolio personnel\.browserslistrc

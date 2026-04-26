@@ -1,0 +1,22 @@
+{
+  "name": "Portfolio de Baye Abdoulaye Chimére Touré",
+  "short_name": "BACT Portfolio",
+  "description": "Portfolio d'un développeur web fullstack basé à Dakar",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050a0e",
+  "theme_color": "#00ff88",
+  "icons": [
+    {
+      "src": "images/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "images/favicon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}</content>
+<parameter name="filePath">c:\Users\SAMBA\Desktop\mon portfolio personnel\manifest.json

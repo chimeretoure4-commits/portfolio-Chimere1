@@ -1,0 +1,411 @@
+/* ============================================
+   PREMIUM EFFECTS - PROJECT CARDS ANIMATIONS
+   Creative effects for portfolio projects
+   ============================================ */
+
+/* Contact Premium Buttons - Enhanced Effects */
+.contact-premium {
+  animation: containerFadeIn 0.6s ease-out both;
+}
+
+@keyframes containerFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.btn-premium {
+  animation: btnSlideIn 0.6s ease-out both;
+  position: relative;
+}
+
+.btn-premium:nth-child(1) {
+  animation-delay: 0.1s;
+}
+
+.btn-premium:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.btn-premium:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+@keyframes btnSlideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.btn-premium::before {
+  animation: shimmer 3s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    left: -100%;
+  }
+  50% {
+    left: 50%;
+  }
+  100% {
+    left: 100%;
+  }
+}
+
+/* Project Tags - Premium Animations */
+.project-tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+  opacity: 0;
+  animation: tagsSlideIn 0.6s ease-out forwards;
+  animation-delay: 0.3s;
+}
+
+@keyframes tagsSlideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.ptag {
+  background: rgba(0, 255, 136, 0.08);
+  border: 1px solid rgba(0, 255, 136, 0.15);
+  color: var(--green);
+  padding: 3px 10px;
+  border-radius: 4px;
+  font-family: 'Space Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  cursor: default;
+}
+
+.ptag::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(0, 255, 136, 0.2), transparent);
+  transition: left 0.5s ease;
+  z-index: -1;
+}
+
+.project-card:hover .ptag::before {
+  left: 100%;
+}
+
+.ptag:hover {
+  background: rgba(0, 255, 136, 0.15);
+  border-color: rgba(0, 255, 136, 0.35);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 255, 136, 0.15);
+}
+
+/* Project Links - Premium Buttons */
+.plink-demo {
+  background: var(--green-glow);
+  border: 1px solid var(--green-border);
+  color: var(--green);
+  position: relative;
+  overflow: hidden;
+}
+
+.plink-demo::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+  transition: left 0.3s ease;
+}
+
+.plink-demo:hover::before {
+  left: 100%;
+}
+
+.plink-demo:hover {
+  background: var(--green);
+  color: var(--dark);
+  border-color: var(--green);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 255, 136, 0.3);
+}
+
+.plink-code {
+  border: 1px solid var(--card-border);
+  color: var(--text-muted);
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.plink-code::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  background: radial-gradient(circle, rgba(0, 255, 136, 0.25));
+  transform: translate(-50%, -50%);
+  transition: width 0.3s ease, height 0.3s ease;
+}
+
+.plink-code:hover::after {
+  width: 100%;
+  height: 100%;
+}
+
+.plink-code:hover {
+  border-color: var(--green);
+  color: var(--green);
+  transform: translateY(-2px);
+}
+
+/* Project Description - Text Animation */
+.project-info p {
+  font-size: 13px;
+  color: var(--text-muted);
+  line-height: 1.7;
+  margin-bottom: 16px;
+  opacity: 0;
+  animation: descSlideIn 0.6s ease-out forwards;
+  animation-delay: 0.25s;
+}
+
+@keyframes descSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Project Card Glow Animation */
+.project-card {
+  position: relative;
+}
+
+.project-card::backdrop {
+  background: radial-gradient(circle at 30% 30%, rgba(0, 255, 136, 0.1), transparent 70%);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.project-card:hover::backdrop {
+  opacity: 1;
+}
+
+/* Floating Particles Effect */
+@keyframes particleFloat {
+  0% {
+    transform: translate(0, 0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(var(--tx), var(--ty)) scale(0);
+    opacity: 0;
+  }
+}
+
+/* Enhanced Border Glow */
+.project-card {
+  background: var(--card-bg);
+  border-image: linear-gradient(
+    135deg,
+    rgba(0, 255, 136, 0.1),
+    rgba(0, 255, 136, 0.3),
+    rgba(0, 255, 136, 0.1)
+  ) 1;
+  transition: border-image 0.3s ease;
+}
+
+/* Responsive Premium Effects */
+@media (max-width: 768px) {
+  .project-card:hover {
+    border-color: rgba(0, 255, 136, 0.3);
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(0, 255, 136, 0.08);
+  }
+
+  .project-img > * {
+    transition: transform 0.3s ease;
+  }
+
+  .project-card:hover .project-img > * {
+    transform: scale(1.02);
+  }
+}
+
+/* ============================================
+   CONTACT ACTION BUTTONS - CREATIVE PREMIUM
+   Interactive email and WhatsApp buttons
+   ============================================ */
+
+.contact-action-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-decoration: none;
+  position: relative;
+  overflow: hidden;
+  font-family: 'Space Mono', monospace;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+/* Email Button - Premium Blue Design */
+.email-btn {
+  background: linear-gradient(135deg, rgba(25, 118, 210, 0.15), rgba(0, 89, 155, 0.1));
+  border: 1.5px solid rgba(25, 118, 210, 0.5);
+  color: #1976d2;
+}
+
+.email-btn::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(25, 118, 210, 0.25), transparent 70%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  z-index: -1;
+}
+
+.email-btn:hover {
+  background: linear-gradient(135deg, rgba(25, 118, 210, 0.25), rgba(0, 89, 155, 0.18));
+  border-color: rgba(25, 118, 210, 0.8);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(25, 118, 210, 0.2);
+}
+
+.email-btn:hover::before {
+  opacity: 1;
+}
+
+.email-btn i {
+  font-size: 13px;
+  animation: iconFloat 2s ease-in-out infinite;
+}
+
+@keyframes iconFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-2px); }
+}
+
+/* WhatsApp Button - Premium Green Design */
+.phone-number {
+  display: block;
+  margin-bottom: 8px;
+  opacity: 0.8;
+  font-size: 13px;
+}
+
+.whatsapp-btn {
+  background: linear-gradient(135deg, rgba(37, 211, 102, 0.15), rgba(17, 146, 86, 0.1));
+  border: 1.5px solid rgba(37, 211, 102, 0.5);
+  color: #25d366;
+  animation: whatsappPulse 2s ease-in-out infinite;
+}
+
+.whatsapp-btn::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.15), transparent);
+  transition: left 0.5s ease;
+}
+
+@keyframes whatsappPulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.15); }
+  50% { box-shadow: 0 0 0 4px rgba(37, 211, 102, 0); }
+}
+
+.whatsapp-btn:hover {
+  background: linear-gradient(135deg, rgba(37, 211, 102, 0.25), rgba(17, 146, 86, 0.18));
+  border-color: rgba(37, 211, 102, 0.8);
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 8px 20px rgba(37, 211, 102, 0.25);
+}
+
+.whatsapp-btn:hover::before {
+  left: 100%;
+}
+
+.whatsapp-btn i {
+  font-size: 14px;
+  animation: whatsappBounce 1s ease-in-out infinite;
+}
+
+@keyframes whatsappBounce {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+}
+
+/* Contact Items Enhancement */
+.ci-val {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.contact-action-btn {
+  animation: contactBtnSlideIn 0.6s ease-out both;
+}
+
+.contact-item:nth-child(2) .contact-action-btn {
+  animation-delay: 0.2s;
+}
+
+.contact-item:nth-child(3) .contact-action-btn {
+  animation-delay: 0.3s;
+}
+
+@keyframes contactBtnSlideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}

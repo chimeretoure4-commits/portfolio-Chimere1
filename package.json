@@ -1,0 +1,54 @@
+{
+  "name": "portfolio-baye-toure",
+  "version": "1.0.0",
+  "description": "Portfolio personnel de Baye Abdoulaye Chimére Touré - Développeur Fullstack",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "python -m http.server 8000",
+    "build": "npm run minify-css && npm run minify-js && npm run optimize-images",
+    "minify-css": "npx cleancss -o style.min.css style.css && npx cleancss -o premium-effects.min.css premium-effects.css",
+    "minify-js": "npx terser script.js -o script.min.js --compress --mangle",
+    "optimize-images": "npx imagemin images/* --out-dir=images/optimized --plugin=mozjpeg --plugin=pngquant --plugin=svgo",
+    "preview": "python -m http.server 8000",
+    "lighthouse": "npx lighthouse http://localhost:8000 --output html --output-path ./lighthouse-report.html",
+    "test-performance": "node test-performance.js",
+    "lint": "npx eslint script.js performance.js",
+    "format": "npx prettier --write \"*.{js,json,css,html}\"",
+    "deploy-netlify": "powershell -ExecutionPolicy Bypass -File deploy-netlify.ps1"
+  },
+  "keywords": [
+    "portfolio",
+    "web-developer",
+    "fullstack",
+    "frontend",
+    "backend",
+    "react",
+    "nodejs",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "author": "Baye Abdoulaye Chimére Touré",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/portfolio-baye-toure.git"
+  },
+  "homepage": "https://yourusername.github.io/portfolio-baye-toure",
+  "dependencies": {},
+  "devDependencies": {
+    "clean-css-cli": "^5.6.3",
+    "terser": "^5.31.0",
+    "imagemin-cli": "^8.0.0",
+    "imagemin-mozjpeg": "^10.0.0",
+    "imagemin-pngquant": "^10.0.0",
+    "imagemin-svgo": "^11.0.0",
+    "lighthouse": "^12.0.0",
+    "eslint": "^8.57.0",
+    "prettier": "^3.2.5"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
